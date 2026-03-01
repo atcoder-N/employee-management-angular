@@ -1,0 +1,28 @@
+{
+  "employees": [
+    {
+      "id": "cd08",
+      "FullName": "Apurva",
+      "Email": "apoorv@inventics.world",
+      "Phone": "09140496216",
+      "Department": "IT",
+      "Salary": 30000
+    },
+    {
+      "id": "19ea",
+      "FullName": "Gaurav",
+      "Email": "Gaurav@inventics.world",
+      "Phone": "787866665",
+      "Department": "Finance",
+      "Salary": 90000
+    },
+    {
+      "id": "a122",
+      "FullName": "Deepak",
+      "Email": "Deepak@inventics.world",
+      "Phone": "992637398",
+      "Department": "Sales",
+      "Salary": 50000
+    }
+  ]
+}

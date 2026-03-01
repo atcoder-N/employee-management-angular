@@ -1,0 +1,60 @@
+.header {
+  display: flex;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  background: linear-gradient(90deg, #1e3c72, #2a5298);
+  color: white;
+  height: 70px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.add-btn {
+  background-color: #b04846;
+  color: white;
+  font-weight: 500;
+  padding: 8px 20px;
+  border-radius: 25px;
+  transition: 0.3s ease-in-out;
+}
+
+.add-btn:hover {
+  background-color: #c62828;
+  transform: scale(1.05);
+}
+
+.table-container {
+  margin-top: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.filter-field {
+  width: 300px;
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+}
+
+th {
+  font-weight: 600;
+}
