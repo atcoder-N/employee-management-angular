@@ -1,52 +1,88 @@
 <div class="employee-dialog">
 
+  <!-- Header -->
+
   <div class="dialog-header">
     <h2>Add Employee</h2>
-    <span class="subtitle">Enter employee information below</span>
+    <p class="subtitle">Enter employee information</p>
   </div>
 
-  <form [formGroup]="registerForm" (ngSubmit)="onFormSubmit()">
+
+  <form [formGroup]="registerForm" (ngSubmit)="onFormSubmit()" class="employee-form">
+
+    <!-- Row 1 -->
 
     <div class="form-row">
-      <div class="form-group">
-        <label>FullName</label>
-        <input type="text" formControlName="FullName">
-      </div>
 
-      <div class="form-group">
-        <label>Email</label>
-        <input type="email" formControlName="Email">
-      </div>
+      <mat-form-field appearance="outline" class="full-field">
+        <mat-label>Full Name</mat-label>
+        <mat-icon matPrefix>person</mat-icon>
+        <input matInput formControlName="FullName" placeholder="Enter full name">
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full-field">
+        <mat-label>Email</mat-label>
+        <mat-icon matPrefix>email</mat-icon>
+        <input matInput formControlName="Email" placeholder="Enter email">
+      </mat-form-field>
+
     </div>
+
+
+    <!-- Row 2 -->
 
     <div class="form-row">
-      <div class="form-group">
-        <label>Phone</label>
-        <input type="text" formControlName="Phone">
-      </div>
 
-      <div class="form-group">
-        <label>Department</label>
-        <select formControlName="Department">
-          <option value="">Select Department</option>
-          <option value="IT">IT</option>
-          <option value="HR">HR</option>
-          <option value="Finance">Finance</option>
-          <option value="Marketing">Marketing</option>
-          <option value="Sales">Sales</option>
-        </select>
-      </div>
+      <mat-form-field appearance="outline" class="full-field">
+        <mat-label>Phone</mat-label>
+        <mat-icon matPrefix>call</mat-icon>
+        <input matInput formControlName="Phone" placeholder="Enter phone number">
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full-field">
+        <mat-label>Department</mat-label>
+
+        <mat-select formControlName="Department">
+
+          <mat-option value="IT">IT</mat-option>
+          <mat-option value="HR">HR</mat-option>
+          <mat-option value="Finance">Finance</mat-option>
+          <mat-option value="Marketing">Marketing</mat-option>
+          <mat-option value="Sales">Sales</mat-option>
+
+        </mat-select>
+
+      </mat-form-field>
+
     </div>
 
-    <div class="form-group full-width">
-      <label>Salary</label>
-      <input type="number" formControlName="Salary">
-    </div>
+
+    <!-- Salary -->
+
+    <mat-form-field appearance="outline" class="salary-field">
+
+      <mat-label>Salary</mat-label>
+      <mat-icon matPrefix>currency_rupee</mat-icon>
+
+      <input matInput type="number" formControlName="Salary" placeholder="Enter salary">
+
+    </mat-form-field>
+
+
+    <!-- Buttons -->
 
     <div class="dialog-actions">
-      <button type="button" class="btn-secondary" type ="button">Cancel</button>
-      <button type="submit" class="btn-primary" type ="submit">Save Employee</button>
+
+      <button mat-stroked-button type="button" mat-dialog-close>
+        Cancel
+      </button>
+
+      <button mat-raised-button color="primary" type="submit">
+        Save Employee
+      </button>
+
     </div>
 
   </form>
+
 </div>

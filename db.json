@@ -1,28 +1,20 @@
 {
   "employees": [
     {
-      "id": "cd08",
       "FullName": "Apurva",
       "Email": "apoorv@inventics.world",
-      "Phone": "09140496216",
-      "Department": "IT",
-      "Salary": 30000
+      "Phone": "9140496216",
+      "Department": "Marketing",
+      "Salary": 1000000,
+      "id": "a36d"
     },
     {
-      "id": "19ea",
-      "FullName": "Gaurav",
-      "Email": "Gaurav@inventics.world",
-      "Phone": "787866665",
+      "id": "8b86",
+      "FullName": "Jony",
+      "Email": "Jony@123gmail.com",
+      "Phone": "88990022",
       "Department": "Finance",
-      "Salary": 90000
-    },
-    {
-      "id": "a122",
-      "FullName": "Deepak",
-      "Email": "Deepak@inventics.world",
-      "Phone": "992637398",
-      "Department": "Sales",
-      "Salary": 50000
+      "Salary": 20000
     }
   ]
 }
