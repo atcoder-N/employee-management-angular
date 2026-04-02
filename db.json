@@ -1,20 +1,52 @@
 {
   "employees": [
     {
-      "FullName": "Apurva",
-      "Email": "apoorv@inventics.world",
-      "Phone": "9140496216",
-      "Department": "Marketing",
-      "Salary": 1000000,
-      "id": "a36d"
-    },
-    {
       "id": "8b86",
       "FullName": "Jony",
       "Email": "Jony@123gmail.com",
       "Phone": "88990022",
       "Department": "Finance",
       "Salary": 20000
+    },
+    {
+      "id": "a99d",
+      "FullName": "Abhay Singh",
+      "Email": "Abhay@123gmail.com",
+      "Phone": "8494942222",
+      "Department": "IT",
+      "Salary": 250000
+    },
+    {
+      "id": "a3c2",
+      "FullName": "Isha",
+      "Email": "Isha@vivo.com",
+      "Phone": "0999999123",
+      "Department": "Marketing",
+      "Salary": 7622
+    },
+    {
+      "id": "2a1a",
+      "FullName": "vivek",
+      "Email": "vivek@gmail.com",
+      "Phone": "8922212344",
+      "Department": "HR",
+      "Salary": 28000
+    },
+    {
+      "id": "3e35",
+      "FullName": "Manik",
+      "Email": "Manik@gmail.com",
+      "Phone": "8949493030",
+      "Department": "Marketing",
+      "Salary": 778890
+    },
+    {
+      "id": "e0e8",
+      "FullName": "Sachin Mavi",
+      "Email": "mavi@gmail.com",
+      "Phone": "999992222",
+      "Department": "Sales",
+      "Salary": 100000
     }
   ]
 }

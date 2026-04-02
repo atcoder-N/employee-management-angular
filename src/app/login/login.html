@@ -1,0 +1,48 @@
+<div class="login-wrapper">
+
+  <!-- 🔥 LEFT SIDE (STICKERS / DESIGN) -->
+  <div class="left-panel">
+
+    <div class="circle"></div>
+    <div class="circle small"></div>
+    <div class="circle big"></div>
+
+    <h1>Employee System</h1>
+    <p>Manage your employees easily 🚀</p>
+
+  </div>
+
+  <!-- 🔐 RIGHT SIDE (LOGIN CARD) -->
+  <div class="login-container">
+
+    <div class="login-card">
+
+      <h2>Welcome Back 👋</h2>
+      <p class="subtitle">Login to continue</p>
+
+      <form (ngSubmit)="loginUser()">
+
+        <div class="input-group">
+          <mat-icon>email</mat-icon>
+          <input type="email" placeholder="Email"
+            [(ngModel)]="email" name="email" required>
+        </div>
+
+        <div class="input-group">
+          <mat-icon>lock</mat-icon>
+          <input type="password" placeholder="Password"
+            [(ngModel)]="password" name="password" required>
+        </div>
+
+        <button type="submit" class="login-btn">Login</button>
+
+      </form>
+
+      <!-- ✅ CREDIT LINE -->
+      <p class="credit">Made with ❤️ by ApoorvTrivedi</p>
+
+    </div>
+
+  </div>
+
+</div>

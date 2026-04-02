@@ -1,0 +1,142 @@
+/* full layout */
+.login-wrapper {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* LEFT PANEL */
+.left-panel {
+  flex: 1;
+  background: linear-gradient(135deg, #3f51b5, #5c6bc0);
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* text */
+.left-panel h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.left-panel p {
+  opacity: 0.9;
+}
+
+/* 🔥 animated circles (stickers) */
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  animation: float 6s infinite ease-in-out;
+}
+
+.circle.small {
+  width: 80px;
+  height: 80px;
+  top: 20%;
+  left: 20%;
+}
+
+.circle.big {
+  width: 150px;
+  height: 150px;
+  bottom: 10%;
+  right: 15%;
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+  top: 60%;
+  left: 60%;
+}
+
+/* animation */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+/* RIGHT SIDE */
+.login-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1e1e2f;
+}
+
+/* card */
+.login-card {
+  background: #2c2c2c;
+  padding: 40px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* input */
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #1e1e1e;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.input-group mat-icon {
+  margin-right: 10px;
+  color: #888;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  width: 100%;
+}
+
+/* button */
+.login-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #3f51b5;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #5c6bc0;
+}
+
+.credit {
+  margin-top: 18px;
+  font-size: 12px;
+  color: #aaa;
+  text-align: center;
+  opacity: 0.8;
+  letter-spacing: 0.6px;
+  transition: all 0.3s ease;
+}
+
+/* hover effect */
+.credit:hover {
+  color: #fff;
+  opacity: 1;
+}
